@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yisen Xu"
 title_separator          : "-"
 name                     : &name "Yisen Xu"
-description              : &description "PhD Candidate in Software Engineering"
+description              : &description "PhD Student at Concordia University and Mila"
 url                      : https://xuyisen.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "xuyisen/xuyisen.github.io"
@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "Yisen Xu"
   avatar           : "profile.jpg" # filename of fallback avatar image placed in /images/, e.g. "profile.jpg"
-  bio              : "PhD Candidate in Software Engineering"
+  bio              : "PhD Student, Concordia University & Mila. LLM coding agents."
   location         : "Montreal, Canada"
-  employer         : "SPEAR Lab"
+  employer         : "Concordia University · Mila"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?hl=zh-CN&user=Xv2J5bMAAAAJ"
   email            : "yisen.xu@mail.concordia.ca"
@@ -102,7 +102,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "yisen-xu-49036a330"
   orcid            : # "http://orcid.org/yourorcidurl"
   pinterest        :
   soundcloud       :

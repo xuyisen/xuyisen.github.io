@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yisen Xu</title>
+<meta name="description" content="Yisen Xu, PhD student at Concordia University and Mila. LLM-based coding agents for software engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --text:#222; --muted:#666; --link:#8a1c2b; --line:#e5e5e5; --badge:#8a1c2b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.6 "Source Serif 4", Georgia, serif; color:var(--text); background:#fff; }
+  main { max-width:860px; margin:0 auto; padding:24px 20px 60px; }
+  a { color:var(--link); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  nav { text-align:right; font-size:15px; border-bottom:1px solid var(--line); padding-bottom:10px; }
+  nav a { margin-left:18px; color:var(--text); }
+  header { display:flex; gap:28px; align-items:center; margin:28px 0 8px; }
+  header img { width:150px; border-radius:6px; }
+  h1 { font-size:34px; font-weight:600; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 6px; }
+  h2 { font-size:22px; font-weight:600; margin:36px 0 10px; padding-bottom:4px; border-bottom:1px solid var(--line); }
+  ul { padding-left:20px; margin:8px 0; }
+  li { margin:4px 0; }
+  .date { color:var(--muted); font-variant-numeric:tabular-nums; }
+  .pub { display:flex; gap:14px; margin:14px 0; }
+  .venue { flex:0 0 96px; height:fit-content; text-align:center; font-size:13px; font-weight:600; color:#fff; background:var(--badge); border-radius:4px; padding:2px 4px; }
+  .venue.pre { background:#888; }
+  .title { font-weight:600; }
+  .authors, .note { font-size:15px; color:var(--muted); }
+  .me { color:var(--text); font-weight:600; text-decoration:underline; }
+  .small { font-size:15px; color:var(--muted); }
+  @media (max-width:600px) {
+    header { flex-direction:column; align-items:flex-start; }
+    .pub { flex-direction:column; gap:4px; }
+    .venue { flex:none; width:fit-content; }
+  }
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <a href="#about">about</a><a href="#news">news</a><a href="#publications">publications</a><a href="#awards">awards</a><a href="#service">service</a>
+</nav>
+
+<header>
+  <img src="images/profile.jpg" alt="Photo of Yisen Xu">
+  <div>
+    <h1>Yisen Xu</h1>
+    <p class="sub">PhD Student, Concordia University &middot; Mila &ndash; Quebec AI Institute</p>
+    <p>
+      <a href="mailto:yisen.xu@mail.concordia.ca">Email</a> /
+      <a href="https://scholar.google.com/citations?user=Xv2J5bMAAAAJ">Google Scholar</a> /
+      <a href="https://github.com/xuyisen">GitHub</a> /
+      <a href="https://www.linkedin.com/in/yisen-xu-49036a330/">LinkedIn</a> /
+      <a href="files/YisenXu-CV.pdf">CV</a>
+    </p>
+  </div>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a Software Engineering PhD student at <a href="https://www.concordia.ca/">Concordia University</a>, Montr&eacute;al, advised by <a href="https://petertsehsun.github.io/">Tse-Hsun (Peter) Chen</a> and <a href="https://jinqiuyang.github.io/">Jinqiu Yang</a> in the SPEAR Lab. I am also a PhD researcher at <a href="https://mila.quebec/en/directory/yisen-xu">Mila &ndash; Quebec AI Institute</a>.</p>
+<p>My research is on <b>LLM-based coding agents</b> for real-world software engineering. I study why agents fail on repository-level tasks and how to make them more reliable without retraining the model:</p>
+<ul>
+  <li><b>Reliable execution.</b> Making sure an agent has checked the right code and tests before it edits code or submits a patch (ECLoop, AAAI 2027).</li>
+  <li><b>Experience reuse.</b> Turning past repairs into reusable repair plans at multiple levels of detail (STAIR; repair plans from historical patches, ICML 2026).</li>
+  <li><b>Trustworthy evaluation.</b> Building benchmarks and stronger tests for LLM-based repair and refactoring (PROBE, ASE 2026; SWE-Refactor).</li>
+</ul>
+<p>Before my PhD, I was a software engineer at Alibaba Group (2022&ndash;2024). I received my M.Sc. in Computer Science and B.Eng. in Software Engineering from <a href="https://www.whu.edu.cn/">Wuhan University</a>, advised by <a href="http://www.jifeng-xuan.com/">Jifeng Xuan</a>.</p>
+</section>
+
+<section id="news">
+<h2>News</h2>
+<ul>
+  <li><span class="date">[12/2026]</span> Our paper <i>ECLoop: An Evidence-Conditioned Execution Layer for Coding Agents</i> was accepted to <b>AAAI 2027</b>.</li>
+  <li><span class="date">[10/2026]</span> Joined <b>Mila &ndash; Quebec AI Institute</b> as a PhD researcher.</li>
+  <li><span class="date">[10/2026]</span> Attended <b>ASE 2026</b> with an <b>ACM SIGSOFT CAPS</b> travel grant.</li>
+  <li><span class="date">[07/2026]</span> Our paper <i>Probe to Generate: Program Variant-Guided Test Augmentation for Repository-Level Repair Benchmarks</i> was accepted to <b>ASE 2026</b>.</li>
+  <li><span class="date">[04/2026]</span> Our paper <i>From Historical Patches to Repair Plans: Outcome-Conditioned Reasoning for Repository-Level Program Repair</i> was accepted to <b>ICML 2026</b>.</li>
+  <li><span class="date">[2026]</span> Served as Local Logistics and Scheduling Chair of <b>AIware 2026</b> (co-located with FSE 2026, Montr&eacute;al).</li>
+  <li><span class="date">[02/2026]</span> Released <a href="https://arxiv.org/abs/2602.03712">SWE-Refactor</a>, a repository-level benchmark for LLM-based code refactoring.</li>
+  <li><span class="date">[12/2024]</span> Our paper <i>MUARF</i> was accepted to the <b>ICSE 2025 Student Research Competition</b>.</li>
+  <li><span class="date">[09/2024]</span> Started my PhD at Concordia University.</li>
+</ul>
+</section>
+
+<section id="publications">
+<h2>Publications</h2>
+<p class="small">(* equal contribution) &middot; Full list on <a href="https://scholar.google.com/citations?user=Xv2J5bMAAAAJ">Google Scholar</a></p>
+
+<div class="pub"><span class="venue">AAAI 2027</span><div>
+  <div class="title">ECLoop: An Evidence-Conditioned Execution Layer for Coding Agents</div>
+  <div class="authors"><span class="me">Yisen Xu</span>*, Chenglin Li*, Zehao Wang, Jinqiu Yang, Tse-Hsun (Peter) Chen</div>
+  <div class="note">AAAI Conference on Artificial Intelligence &middot; [<a href="https://arxiv.org/abs/2607.28815">arXiv</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue">ICML 2026</span><div>
+  <div class="title">From Historical Patches to Repair Plans: Outcome-Conditioned Reasoning for Repository-Level Program Repair</div>
+  <div class="authors">Chenglin Li, <span class="me">Yisen Xu</span>, Zehao Wang, Shin Hwei Tan, Tse-Hsun (Peter) Chen</div>
+  <div class="note">International Conference on Machine Learning &middot; [<a href="https://arxiv.org/abs/2601.23257">arXiv</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue">ASE 2026</span><div>
+  <div class="title">Probe to Generate: Program Variant-Guided Test Augmentation for Repository-Level Repair Benchmarks</div>
+  <div class="authors">Chenglin Li*, <span class="me">Yisen Xu</span>*, Zehao Wang, Shin Hwei Tan, Tse-Hsun (Peter) Chen</div>
+  <div class="note">IEEE/ACM International Conference on Automated Software Engineering</div>
+</div></div>
+
+<div class="pub"><span class="venue">ASE 2025</span><div>
+  <div class="title">Coverage-Based Harmfulness Testing for LLM Code Transformation</div>
+  <div class="authors">Honghao Tan, Haibo Wang, Diany Pressato, <span class="me">Yisen Xu</span>, Shin Hwei Tan</div>
+  <div class="note">IEEE/ACM International Conference on Automated Software Engineering</div>
+</div></div>
+
+<div class="pub"><span class="venue">ICSE 2025 SRC</span><div>
+  <div class="title">MUARF: Leveraging Multi-Agent Workflows for Automated Code Refactoring</div>
+  <div class="authors"><span class="me">Yisen Xu</span></div>
+  <div class="note">ICSE 2025 Companion, Student Research Competition &middot; [<a href="https://conf.researchr.org/details/icse-2025/icse-2025-SRC/14/MUARF-Leveraging-Multi-Agent-Workflows-for-Automated-Code-Refactoring">page</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue">EMSE 2020</span><div>
+  <div class="title">Mining the Use of Higher-Order Functions: An Exploratory Study on Scala Programs</div>
+  <div class="authors"><span class="me">Yisen Xu</span>, Fan Wu, Xiangyang Jia, Lingbo Li, Jifeng Xuan</div>
+  <div class="note">Empirical Software Engineering, 25: 4547&ndash;4584 &middot; [<a href="files/EMSE_Publication-Yisen_Xu.pdf">PDF</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue">JCST 2020</span><div>
+  <div class="title">Automatically Identifying Calling-Prone Higher-Order Functions of Scala Programs to Assist Testers</div>
+  <div class="authors"><span class="me">Yisen Xu</span>, Xiangyang Jia, Fan Wu, Lingbo Li, Jifeng Xuan</div>
+  <div class="note">Journal of Computer Science and Technology, 35: 1278&ndash;1294 &middot; [<a href="files/JCST_Publication-Yisen_Xu.pdf">PDF</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue">IWSC 2020</span><div>
+  <div class="title">Clone Detection on Large Scala Codebases</div>
+  <div class="authors">Wahidur Rahman, <span class="me">Yisen Xu</span>, Fan Pu, Jifeng Xuan, Xiangyang Jia, Michail Basios, Leslie Kanthan, Lingbo Li, Fan Wu, Baowen Xu</div>
+  <div class="note">IEEE International Workshop on Software Clones</div>
+</div></div>
+
+<div class="pub"><span class="venue">Internetware 2019</span><div>
+  <div class="title">Writing Tests for This Higher-Order Function First: Automatically Identifying Future Callings to Assist Testers</div>
+  <div class="authors"><span class="me">Yisen Xu</span>, Xiangyang Jia, Jifeng Xuan</div>
+  <div class="note">Asia-Pacific Symposium on Internetware &middot; [<a href="files/Internetware_2019_Publication-Yisen_Xu.pdf">PDF</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue">ICECCS 2018</span><div>
+  <div class="title">EH-Recommender: Recommending Exception Handling Strategies Based on Program Context</div>
+  <div class="authors">Yuhang Li, Shi Ying, Xiangyang Jia, <span class="me">Yisen Xu</span>, Lili Zhao, Guoli Cheng, Bingming Wang, Jifeng Xuan</div>
+  <div class="note">International Conference on Engineering of Complex Computer Systems</div>
+</div></div>
+
+<h3>Preprints</h3>
+
+<div class="pub"><span class="venue pre">arXiv 2026</span><div>
+  <div class="title">Reusing Past Repairs Through Hierarchical Trajectory Abstraction for Coding Agents</div>
+  <div class="authors"><span class="me">Yisen Xu</span>, Jiayuan Zhou, Ruiqi Pan, Tse-Hsun (Peter) Chen</div>
+  <div class="note">[<a href="https://arxiv.org/abs/2607.29658">arXiv</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue pre">arXiv 2026</span><div>
+  <div class="title">SWE-Refactor: A Repository-Level Benchmark for Real-World LLM-Based Code Refactoring</div>
+  <div class="authors"><span class="me">Yisen Xu</span>, Jinqiu Yang, Tse-Hsun (Peter) Chen</div>
+  <div class="note">[<a href="https://arxiv.org/abs/2602.03712">arXiv</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue pre">arXiv 2025</span><div>
+  <div class="title">MANTRA: Enhancing Automated Method-Level Refactoring with Contextual RAG and Multi-Agent LLM Collaboration</div>
+  <div class="authors"><span class="me">Yisen Xu</span>, Feng Lin, Jinqiu Yang, Tse-Hsun (Peter) Chen, Nikolaos Tsantalis</div>
+  <div class="note">[<a href="https://arxiv.org/abs/2503.14340">arXiv</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue pre">arXiv 2026</span><div>
+  <div class="title">RETRACE: From Entangled Repair Histories to Reusable Experience for CI Repair</div>
+  <div class="authors">Rabeya Khatun Muna, Muhammad Ahasanuzzaman, Nakhla Rafi, <span class="me">Yisen Xu</span>, Jinqiu Yang, Tse-Hsun (Peter) Chen</div>
+  <div class="note">[<a href="https://arxiv.org/abs/2610.04658">arXiv</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue pre">arXiv 2026</span><div>
+  <div class="title">Independent Patch Verification for Coding Agents with a Bidirectional Reconstruct-and-Verify Framework</div>
+  <div class="authors">Chenglin Li, <span class="me">Yisen Xu</span>, Zehao Wang, Shin Hwei Tan, Tse-Hsun (Peter) Chen</div>
+  <div class="note">[<a href="https://arxiv.org/abs/2608.08950">arXiv</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue pre">arXiv 2026</span><div>
+  <div class="title">Turning Interaction History into Execution State: A Runtime Layer for Long-Horizon Coding Agents</div>
+  <div class="authors">Zehao Wang, <span class="me">Yisen Xu</span>, Chenglin Li, Chao Peng, Bram Adams, Ahmed E. Hassan, Tse-Hsun (Peter) Chen</div>
+  <div class="note">[<a href="https://arxiv.org/abs/2608.00808">arXiv</a>]</div>
+</div></div>
+
+<div class="pub"><span class="venue pre">arXiv 2026</span><div>
+  <div class="title">Rethinking Code Performance Benchmarks for LLMs</div>
+  <div class="authors">Nhat Minh Le, <span class="me">Yisen Xu</span>, Zhijie Wang, Tse-Hsun (Peter) Chen</div>
+  <div class="note">[<a href="https://arxiv.org/abs/2607.07619">arXiv</a>]</div>
+</div></div>
+</section>
+
+<section id="awards">
+<h2>Awards and Honors</h2>
+<ul>
+  <li>ACM SIGSOFT CAPS Travel Grant (ASE 2026), 2026</li>
+  <li>Conference Travel Support, Gina Cody School of Engineering and Computer Science, Concordia University, 2025</li>
+  <li>Split Graduate Fellowship, Gina Cody School of Engineering and Computer Science, Concordia University, 2024</li>
+  <li>International Tuition Award of Excellence, Concordia University, 2024</li>
+  <li>National Scholarship, Ministry of Education of China, 2021</li>
+  <li>First Prize Scholarship, Wuhan University, 2020, 2021</li>
+  <li>Second Prize Scholarship, Wuhan University, 2018, 2019</li>
+</ul>
+</section>
+
+<section id="service">
+<h2>Service</h2>
+<ul>
+  <li>Local Logistics and Scheduling Chair: AIware 2026 (co-located with FSE 2026)</li>
+</ul>
+</section>
+</main>
+</body>
+</html>
