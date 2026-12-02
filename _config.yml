@@ -84,10 +84,10 @@ author:
   avatar           : "profile.jpg" # filename of fallback avatar image placed in /images/, e.g. "profile.jpg"
   bio              : "PhD Student, Concordia University & Mila. LLM coding agents."
   location         : "Montreal, Canada"
-  employer         : "Concordia University · Mila"
+  employer         : "Mila · Concordia University"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?hl=zh-CN&user=Xv2J5bMAAAAJ"
-  email            : "yisen.xu@mail.concordia.ca"
+  email            : "yisen.xu@mila.quebec"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              : "https://petertsehsun.github.io/"
   bitbucket        :
